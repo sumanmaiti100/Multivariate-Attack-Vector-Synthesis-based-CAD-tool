@@ -93,4 +93,4 @@ A sample output plot for IEEE 9 Bus case is provided above.
 
 
 ## Demo Video
-A video demo is also attached in this repository
+(https://drive.google.com/drive/folders/1-uHsJ1wBgHXB1nFwDKM6PEzL8nHcdEP4)
